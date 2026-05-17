@@ -1,0 +1,185 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 14px;
+}
+
+.header {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+}
+
+.second {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.link a,
+.link2 a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+  font-size: 13px;
+}
+
+.main p {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.link3 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 10px 20px;
+}
+
+.link3 a {
+  text-decoration: none;
+  color: black;
+  font-size: 12px;
+}
+
+.link3 a:nth-child(11) {
+  color: red;
+}
+
+.image,
+.image2,
+.image3,
+.image4 {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.image img,
+.image2 img,
+.image3 img,
+.image4 img {
+  width: 100%;
+  max-width: 50%;
+  height: auto;
+}
+
+.image {
+  overflow-x: auto;
+  flex-wrap: nowrap;
+}
+
+.image img {
+  min-width: 300px;
+}
+
+.link4 {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 15px 0;
+}
+
+.link4 a {
+  text-decoration: none;
+  color: black;
+  font-size: 13px;
+}
+
+.video-container video {
+  width: 100%;
+  max-width: 1750px;
+  margin: 20px auto;
+  display: block;
+}
+
+.image-5 img {
+  width: 100%;
+  height: auto;
+}
+
+.main-footer-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.footer {
+  max-width: 250px;
+  text-align: center;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer ul a {
+  text-decoration: none;
+  color: #333;
+  font-size: 12px;
+  display: block;
+  padding: 5px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 11px;
+}
+
+.footer-2 ul {
+  padding-top: 10px;
+}
+
+.footer-2 li {
+  list-style: none;
+  display: inline;
+  padding: 10px;
+}
+
+.footer-2 a {
+  text-decoration: none;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+
+  .second {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .link,
+  .link2 {
+    text-align: center;
+  }
+
+  .link3 {
+    display: none;
+  }
+
+  .image img,
+  .image2 img,
+  .image3 img,
+  .image4 img {
+    max-width: 100%;
+  }
+
+  .main-footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer {
+    max-width: 100%;
+  }
+}
